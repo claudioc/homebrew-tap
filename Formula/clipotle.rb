@@ -3,13 +3,13 @@
 class Clipotle < Formula
   desc "Declarative CLI video assembler powered by FFmpeg"
   homepage "https://github.com/claudioc/clipotle"
-  version "1.2.0"
+  version "1.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/claudioc/clipotle/releases/download/v#{version}/clipotle-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "fd2d3d2463111e7dd45852986bf3e936e533a0b102fc635c1817a0fd395cfce5"
+      sha256 "863bb9bd86be56aa4904721b105eeab272d554f06a30d076f8f16cd20f830370"
     end
 
     depends_on "ffmpeg-full"
@@ -18,7 +18,7 @@ class Clipotle < Formula
   on_linux do
     on_intel do
       url "https://github.com/claudioc/clipotle/releases/download/v#{version}/clipotle-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9f832282975b29cbbe8ded921a235f65d355df0b2aeb3f1a397bc75929b83828"
+      sha256 "2a52f4af6619297fcba35ebe33ba7a941c83c5477b6528893fd5b3be8e56a744"
     end
 
     depends_on "ffmpeg"
